@@ -47,6 +47,7 @@ public class SimulationManager implements Runnable {
 
         try {
             File file = new File("simulationLog.txt");
+            //File file = new File("Test3.txt");
             if (!file.exists())
                 file.createNewFile();
             fileWriter = new BufferedWriter(new FileWriter(file, false));
