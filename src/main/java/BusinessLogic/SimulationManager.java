@@ -21,11 +21,12 @@ public class SimulationManager implements Runnable {
 
     private Scheduler scheduler;
     private SimulationFrame frame;
+    private SimulationDisplayFrame displayFrame;
     private List<Task> generatedTasks;
     private BufferedWriter fileWriter;
 
     private int peakHour = 0;
-    private int peakHourWaitingTime = 0;
+    private int peakHourClientsNumber = 0;
     private int totalClientsWaiting = 0;
     private int totalTimeWaiting = 0;
     private int totalServiceTime=0;
@@ -44,10 +45,13 @@ public class SimulationManager implements Runnable {
         generateNRandomTasks(optionsFrame.getMinArrivalTime(), optionsFrame.getMaxArrivalTime());
 
         frame= new SimulationFrame();
+        displayFrame = new SimulationDisplayFrame(scheduler.getServers());
+        displayFrame.setVisible(true);
 
         try {
             File file = new File("simulationLog.txt");
-            //File file = new File("Test3.txt");
+            //File file = new File("Test3Time.txt");
+            //File file = new File("Test3Queue.txt");
             if (!file.exists())
                 file.createNewFile();
             fileWriter = new BufferedWriter(new FileWriter(file, false));
@@ -121,25 +125,22 @@ public class SimulationManager implements Runnable {
         return true;
     }
 
-    public void updateWaitingTimeAndNumberOfClientsServed(int currentTime){
+    public void updateWaitingTime(int currentTime){
         for(Server server: scheduler.getServers()) {
             for(int j=0;j<server.getTasks().length;j++) {
                 //a new client is waiting
                 if (j!=0 && server.getTasks()[j].getArrivalTime() == currentTime - 1)
                     server.getClientsWaiting().getAndAdd(1);
-                //a new client is being served
-                if (server.getFirstClientID().get() == server.getTasks()[j].getID())
-                    server.getTimeClientsServed().getAndAdd(1);
             }
         }
     }
 
     public void checkPeakHour(int currentTime){
-        int waitingTime=0;
+        int clientsNumber=0;
         for(Server server: scheduler.getServers())
-            waitingTime = waitingTime + server.getWaitingPeriod().get();
-        if(waitingTime > peakHourWaitingTime) {
-            peakHourWaitingTime=waitingTime;
+            clientsNumber += server.getTasks().length;
+        if(clientsNumber > peakHourClientsNumber) {
+            peakHourClientsNumber=clientsNumber;
             peakHour = currentTime;
         }
     }
@@ -170,7 +171,7 @@ public class SimulationManager implements Runnable {
             logMessage.append("Average service time: ").append(avgServiceTime).append("\n");
         }
 
-        logMessage.append("Peak hour: ").append(peakHour).append(" | Waiting time: ").append(peakHourWaitingTime).append("\n");
+        logMessage.append("Peak hour: ").append(peakHour).append(" | Clients number: ").append(peakHourClientsNumber).append("\n");
         frame.appendLog(logMessage.toString());
         writeLogInFile(logMessage);
     }
@@ -179,14 +180,14 @@ public class SimulationManager implements Runnable {
     public void run() {
         int currentTime = 0;
 
-        while (currentTime <= timeLimit && waitingQueueIsNotEmpty() && (serversAreNotEmpty() || generatedTasks.getFirst().getArrivalTime()==currentTime)) {
+        while (currentTime <= timeLimit && (waitingQueueIsNotEmpty() || (serversAreNotEmpty() || (!generatedTasks.isEmpty() && generatedTasks.getFirst().getArrivalTime()==currentTime)))) {
             StringBuilder logMessage = new StringBuilder();
             logMessage.append("Time ").append(currentTime).append("\n");
 
             processTask(currentTime);
 
-            //update waiting time and number of clients served for each server
-            updateWaitingTimeAndNumberOfClientsServed(currentTime);
+            //update waiting time for each server
+            updateWaitingTime(currentTime);
 
             appendClientsToLog(logMessage);
             appendServersToLog(logMessage);
@@ -196,6 +197,7 @@ public class SimulationManager implements Runnable {
             logMessage.append("\n");
             frame.appendLog(logMessage.toString());
             writeLogInFile(logMessage);
+            displayFrame.updateQueues(scheduler.getServers());
 
             try {
                 Thread.sleep(1000);

@@ -1,0 +1,202 @@
+Time 0
+Waiting clients: (1,2,4) (2,2,2) (3,2,5) (9,2,3) (4,3,2) (7,4,5) (5,5,4) (6,5,3) (8,5,2) 
+Queue 1: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+Queue 2: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+Queue 3: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+
+Time 1
+Waiting clients: (1,2,4) (2,2,2) (3,2,5) (9,2,3) (4,3,2) (7,4,5) (5,5,4) (6,5,3) (8,5,2) 
+Queue 1: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+Queue 2: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+Queue 3: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+
+Time 2
+Waiting clients: (4,3,2) (7,4,5) (5,5,4) (6,5,3) (8,5,2) 
+Queue 1: [(1, 2, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+Queue 2: [(2, 2, 2) (9, 2, 3) ] | Total Waiting Time: 5s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+Queue 3: [(3, 2, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+
+Time 3
+Waiting clients: (7,4,5) (5,5,4) (6,5,3) (8,5,2) 
+Queue 1: [(1, 2, 3) (4, 3, 2) ] | Total Waiting Time: 5s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+Queue 2: [(2, 2, 1) (9, 2, 3) ] | Total Waiting Time: 4s
+     Total waiting time: 1
+     Waiting clients number: 1
+     Total service time: 0
+     Served clients number: 0
+Queue 3: [(3, 2, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+
+Time 4
+Waiting clients: (5,5,4) (6,5,3) (8,5,2) 
+Queue 1: [(1, 2, 2) (4, 3, 2) ] | Total Waiting Time: 4s
+     Total waiting time: 1
+     Waiting clients number: 1
+     Total service time: 0
+     Served clients number: 0
+Queue 2: [(9, 2, 3) (7, 4, 5) ] | Total Waiting Time: 8s
+     Total waiting time: 2
+     Waiting clients number: 2
+     Total service time: 2
+     Served clients number: 1
+Queue 3: [(3, 2, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+
+Time 5
+Waiting clients: 
+Queue 1: [(1, 2, 1) (4, 3, 2) (6, 5, 3) (8, 5, 2) ] | Total Waiting Time: 8s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 0
+     Served clients number: 0
+Queue 2: [(9, 2, 2) (7, 4, 5) ] | Total Waiting Time: 7s
+     Total waiting time: 3
+     Waiting clients number: 3
+     Total service time: 2
+     Served clients number: 1
+Queue 3: [(3, 2, 2) (5, 5, 4) ] | Total Waiting Time: 6s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 0
+     Served clients number: 0
+
+Time 6
+Waiting clients: 
+Queue 1: [(4, 3, 2) (6, 5, 3) (8, 5, 2) ] | Total Waiting Time: 7s
+     Total waiting time: 5
+     Waiting clients number: 4
+     Total service time: 4
+     Served clients number: 1
+Queue 2: [(9, 2, 1) (7, 4, 5) ] | Total Waiting Time: 6s
+     Total waiting time: 4
+     Waiting clients number: 3
+     Total service time: 2
+     Served clients number: 1
+Queue 3: [(3, 2, 1) (5, 5, 4) ] | Total Waiting Time: 5s
+     Total waiting time: 1
+     Waiting clients number: 1
+     Total service time: 0
+     Served clients number: 0
+
+Time 7
+Waiting clients: 
+Queue 1: [(4, 3, 1) (6, 5, 3) (8, 5, 2) ] | Total Waiting Time: 6s
+     Total waiting time: 7
+     Waiting clients number: 4
+     Total service time: 4
+     Served clients number: 1
+Queue 2: [(7, 4, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 5
+     Waiting clients number: 4
+     Total service time: 5
+     Served clients number: 2
+Queue 3: [(5, 5, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 2
+     Waiting clients number: 2
+     Total service time: 5
+     Served clients number: 1
+
+Time 8
+Waiting clients: 
+Queue 1: [(6, 5, 3) (8, 5, 2) ] | Total Waiting Time: 5s
+     Total waiting time: 9
+     Waiting clients number: 5
+     Total service time: 6
+     Served clients number: 2
+Queue 2: [(7, 4, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 5
+     Waiting clients number: 4
+     Total service time: 5
+     Served clients number: 2
+Queue 3: [(5, 5, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 2
+     Waiting clients number: 2
+     Total service time: 5
+     Served clients number: 1
+
+Time 9
+Waiting clients: 
+Queue 1: [(6, 5, 2) (8, 5, 2) ] | Total Waiting Time: 4s
+     Total waiting time: 10
+     Waiting clients number: 5
+     Total service time: 6
+     Served clients number: 2
+Queue 2: [(7, 4, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 5
+     Waiting clients number: 4
+     Total service time: 5
+     Served clients number: 2
+Queue 3: [(5, 5, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 2
+     Waiting clients number: 2
+     Total service time: 5
+     Served clients number: 1
+
+FINAL SIMULATION STATUS
+Time 10
+Waiting clients: 
+Queue 1: [(6, 5, 1) (8, 5, 2) ] | Total Waiting Time: 3s
+     Total waiting time: 11
+     Waiting clients number: 5
+     Total service time: 6
+     Served clients number: 2
+Queue 2: [(7, 4, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 5
+     Waiting clients number: 4
+     Total service time: 5
+     Served clients number: 2
+Queue 3: [(5, 5, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 2
+     Waiting clients number: 2
+     Total service time: 5
+     Served clients number: 1
+
+Average waiting time: 1.6363636
+Average service time: 3.2
+Peak hour: 5 | Clients number: 8

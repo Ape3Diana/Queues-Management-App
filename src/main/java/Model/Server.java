@@ -11,7 +11,7 @@ public class Server implements Runnable {
     private AtomicInteger timeClientsServed;
     private AtomicInteger timeWaiting;
     private AtomicInteger clientsWaiting;
-    private AtomicInteger firstClientID;
+    private AtomicInteger initClientTime;
 
     public Task[] getTasks(){
         return tasks.toArray(new Task[0]);
@@ -33,10 +33,6 @@ public class Server implements Runnable {
         return clientsWaiting;
     }
 
-    public AtomicInteger getFirstClientID() {
-        return firstClientID;
-    }
-
     public AtomicInteger getClientsServed() {
         return clientsServed;
     }
@@ -48,12 +44,12 @@ public class Server implements Runnable {
         timeClientsServed = new AtomicInteger(0);
         timeWaiting = new AtomicInteger(0);
         clientsWaiting = new AtomicInteger(0);
-        firstClientID = new AtomicInteger(0);
+        initClientTime = new AtomicInteger(0);
     }
 
     public void addTask(Task newTask) {
-        if(tasks.size() == 0)
-            firstClientID.set(0);
+        if(tasks.isEmpty())
+            initClientTime.set(newTask.getServiceTime());
         tasks.add(newTask);
         waitingPeriod.addAndGet(newTask.getServiceTime());
     }
@@ -66,15 +62,15 @@ public class Server implements Runnable {
                 if(currentTask!=null){
                     timeWaiting.addAndGet(tasks.size()-1);
 
-                    if(firstClientID.get() != currentTask.getID()){
-                        clientsServed.incrementAndGet();
-                        firstClientID.set(currentTask.getID());
-                    }
-
                     if(currentTask.getServiceTime() == 1){
                         tasks.poll();
-                        timeClientsServed.incrementAndGet();
-                        if (tasks.peek()!=null) clientsWaiting.incrementAndGet();
+                        clientsServed.incrementAndGet();
+                        timeClientsServed.addAndGet(initClientTime.get());
+
+                        if (tasks.peek()!=null) {
+                            clientsWaiting.incrementAndGet();
+                            initClientTime.set(tasks.peek().getServiceTime());
+                        }
                     }
                     else
                         currentTask.setServiceTime(currentTask.getServiceTime() - 1);
