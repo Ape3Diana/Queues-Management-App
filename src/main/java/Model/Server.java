@@ -68,7 +68,7 @@ public class Server implements Runnable {
                         timeClientsServed.addAndGet(initClientTime.get());
 
                         if (tasks.peek()!=null) {
-                            clientsWaiting.incrementAndGet();
+                            //clientsWaiting.incrementAndGet();
                             initClientTime.set(tasks.peek().getServiceTime());
                         }
                     }

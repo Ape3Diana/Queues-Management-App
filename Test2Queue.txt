@@ -1,5 +1,5 @@
 Time 0
-Waiting clients: (13,3,3) (48,3,7) (43,4,2) (25,6,7) (12,7,5) (35,7,4) (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
+Waiting clients: (35,2,1) (45,2,4) (10,3,6) (17,4,4) (26,5,3) (40,5,3) (22,6,3) (31,6,1) (38,7,1) (42,7,7) (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
 Queue 1: [] | Total Waiting Time: 0s
      Total waiting time: 0
      Waiting clients number: 0
@@ -27,7 +27,7 @@ Queue 5: [] | Total Waiting Time: 0s
      Served clients number: 0
 
 Time 1
-Waiting clients: (13,3,3) (48,3,7) (43,4,2) (25,6,7) (12,7,5) (35,7,4) (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
+Waiting clients: (35,2,1) (45,2,4) (10,3,6) (17,4,4) (26,5,3) (40,5,3) (22,6,3) (31,6,1) (38,7,1) (42,7,7) (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
 Queue 1: [] | Total Waiting Time: 0s
      Total waiting time: 0
      Waiting clients number: 0
@@ -55,13 +55,13 @@ Queue 5: [] | Total Waiting Time: 0s
      Served clients number: 0
 
 Time 2
-Waiting clients: (13,3,3) (48,3,7) (43,4,2) (25,6,7) (12,7,5) (35,7,4) (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [] | Total Waiting Time: 0s
+Waiting clients: (10,3,6) (17,4,4) (26,5,3) (40,5,3) (22,6,3) (31,6,1) (38,7,1) (42,7,7) (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(35, 2, 1) ] | Total Waiting Time: 1s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 2: [] | Total Waiting Time: 0s
+Queue 2: [(45, 2, 4) ] | Total Waiting Time: 4s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
@@ -83,13 +83,13 @@ Queue 5: [] | Total Waiting Time: 0s
      Served clients number: 0
 
 Time 3
-Waiting clients: (43,4,2) (25,6,7) (12,7,5) (35,7,4) (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(13, 3, 3) ] | Total Waiting Time: 3s
+Waiting clients: (17,4,4) (26,5,3) (40,5,3) (22,6,3) (31,6,1) (38,7,1) (42,7,7) (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(10, 3, 6) ] | Total Waiting Time: 6s
      Total waiting time: 0
      Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
-Queue 2: [(48, 3, 7) ] | Total Waiting Time: 7s
+     Total service time: 1
+     Served clients number: 1
+Queue 2: [(45, 2, 3) ] | Total Waiting Time: 3s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
@@ -111,18 +111,18 @@ Queue 5: [] | Total Waiting Time: 0s
      Served clients number: 0
 
 Time 4
-Waiting clients: (25,6,7) (12,7,5) (35,7,4) (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(13, 3, 2) ] | Total Waiting Time: 2s
+Waiting clients: (26,5,3) (40,5,3) (22,6,3) (31,6,1) (38,7,1) (42,7,7) (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(10, 3, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 1
+     Served clients number: 1
+Queue 2: [(45, 2, 2) ] | Total Waiting Time: 2s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 2: [(48, 3, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
-Queue 3: [(43, 4, 2) ] | Total Waiting Time: 2s
+Queue 3: [(17, 4, 4) ] | Total Waiting Time: 4s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
@@ -139,1378 +139,1322 @@ Queue 5: [] | Total Waiting Time: 0s
      Served clients number: 0
 
 Time 5
-Waiting clients: (25,6,7) (12,7,5) (35,7,4) (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(13, 3, 1) ] | Total Waiting Time: 1s
+Waiting clients: (22,6,3) (31,6,1) (38,7,1) (42,7,7) (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(10, 3, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 1
+     Served clients number: 1
+Queue 2: [(45, 2, 1) ] | Total Waiting Time: 1s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 2: [(48, 3, 5) ] | Total Waiting Time: 5s
+Queue 3: [(17, 4, 3) ] | Total Waiting Time: 3s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 3: [(43, 4, 1) ] | Total Waiting Time: 1s
+Queue 4: [(26, 5, 3) ] | Total Waiting Time: 3s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 4: [] | Total Waiting Time: 0s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
-Queue 5: [] | Total Waiting Time: 0s
+Queue 5: [(40, 5, 3) ] | Total Waiting Time: 3s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
 
 Time 6
-Waiting clients: (12,7,5) (35,7,4) (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(25, 6, 7) ] | Total Waiting Time: 7s
+Waiting clients: (38,7,1) (42,7,7) (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(10, 3, 3) (31, 6, 1) ] | Total Waiting Time: 4s
      Total waiting time: 0
      Waiting clients number: 0
-     Total service time: 3
+     Total service time: 1
      Served clients number: 1
-Queue 2: [(48, 3, 4) ] | Total Waiting Time: 4s
+Queue 2: [(22, 6, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 4
+     Served clients number: 1
+Queue 3: [(17, 4, 2) ] | Total Waiting Time: 2s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 3: [] | Total Waiting Time: 0s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 2
-     Served clients number: 1
-Queue 4: [] | Total Waiting Time: 0s
+Queue 4: [(26, 5, 2) ] | Total Waiting Time: 2s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 5: [] | Total Waiting Time: 0s
+Queue 5: [(40, 5, 2) ] | Total Waiting Time: 2s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
 
 Time 7
-Waiting clients: (32,8,7) (46,8,7) (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(25, 6, 6) ] | Total Waiting Time: 6s
+Waiting clients: (3,8,7) (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(10, 3, 2) (31, 6, 1) ] | Total Waiting Time: 3s
+     Total waiting time: 1
+     Waiting clients number: 1
+     Total service time: 1
+     Served clients number: 1
+Queue 2: [(22, 6, 2) (38, 7, 1) ] | Total Waiting Time: 3s
      Total waiting time: 0
      Waiting clients number: 0
-     Total service time: 3
+     Total service time: 4
      Served clients number: 1
-Queue 2: [(48, 3, 3) ] | Total Waiting Time: 3s
+Queue 3: [(17, 4, 1) (42, 7, 7) ] | Total Waiting Time: 8s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 3: [(12, 7, 5) ] | Total Waiting Time: 5s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 2
-     Served clients number: 1
-Queue 4: [(35, 7, 4) ] | Total Waiting Time: 4s
+Queue 4: [(26, 5, 1) ] | Total Waiting Time: 1s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
-Queue 5: [] | Total Waiting Time: 0s
+Queue 5: [(40, 5, 1) ] | Total Waiting Time: 1s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 0
      Served clients number: 0
 
 Time 8
-Waiting clients: (8,9,7) (19,9,3) (50,9,5) (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(25, 6, 5) (46, 8, 7) ] | Total Waiting Time: 12s
+Waiting clients: (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(10, 3, 1) (31, 6, 1) ] | Total Waiting Time: 2s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 1
+     Served clients number: 1
+Queue 2: [(22, 6, 1) (38, 7, 1) ] | Total Waiting Time: 2s
+     Total waiting time: 1
+     Waiting clients number: 1
+     Total service time: 4
+     Served clients number: 1
+Queue 3: [(42, 7, 7) ] | Total Waiting Time: 7s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 4
+     Served clients number: 1
+Queue 4: [(3, 8, 7) ] | Total Waiting Time: 7s
      Total waiting time: 0
      Waiting clients number: 0
      Total service time: 3
      Served clients number: 1
-Queue 2: [(48, 3, 2) ] | Total Waiting Time: 2s
+Queue 5: [] | Total Waiting Time: 0s
      Total waiting time: 0
      Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
-Queue 3: [(12, 7, 4) ] | Total Waiting Time: 4s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 2
+     Total service time: 3
      Served clients number: 1
-Queue 4: [(35, 7, 3) ] | Total Waiting Time: 3s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
-Queue 5: [(32, 8, 7) ] | Total Waiting Time: 7s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
 
 Time 9
-Waiting clients: (1,10,6) (14,10,2) (23,10,7) (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(25, 6, 4) (46, 8, 7) ] | Total Waiting Time: 11s
-     Total waiting time: 1
+Waiting clients: (4,10,5) (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(31, 6, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 3
      Waiting clients number: 1
+     Total service time: 7
+     Served clients number: 2
+Queue 2: [(38, 7, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 7
+     Served clients number: 2
+Queue 3: [(42, 7, 6) ] | Total Waiting Time: 6s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 4
+     Served clients number: 1
+Queue 4: [(3, 8, 6) ] | Total Waiting Time: 6s
+     Total waiting time: 0
+     Waiting clients number: 0
      Total service time: 3
      Served clients number: 1
-Queue 2: [(48, 3, 1) (8, 9, 7) ] | Total Waiting Time: 8s
+Queue 5: [] | Total Waiting Time: 0s
      Total waiting time: 0
      Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
-Queue 3: [(12, 7, 3) (19, 9, 3) ] | Total Waiting Time: 6s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 2
+     Total service time: 3
      Served clients number: 1
-Queue 4: [(35, 7, 2) (50, 9, 5) ] | Total Waiting Time: 7s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
-Queue 5: [(32, 8, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 0
-     Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
 
 Time 10
-Waiting clients: (49,11,4) (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(25, 6, 3) (46, 8, 7) (23, 10, 7) ] | Total Waiting Time: 17s
+Waiting clients: (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(4, 10, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 3
+     Waiting clients number: 1
+     Total service time: 8
+     Served clients number: 3
+Queue 2: [] | Total Waiting Time: 0s
      Total waiting time: 2
      Waiting clients number: 1
-     Total service time: 3
-     Served clients number: 1
-Queue 2: [(8, 9, 7) (1, 10, 6) ] | Total Waiting Time: 13s
+     Total service time: 8
+     Served clients number: 3
+Queue 3: [(42, 7, 5) ] | Total Waiting Time: 5s
      Total waiting time: 1
-     Waiting clients number: 1
-     Total service time: 7
+     Waiting clients number: 0
+     Total service time: 4
      Served clients number: 1
-Queue 3: [(12, 7, 2) (19, 9, 3) ] | Total Waiting Time: 5s
-     Total waiting time: 1
-     Waiting clients number: 1
-     Total service time: 2
-     Served clients number: 1
-Queue 4: [(35, 7, 1) (50, 9, 5) ] | Total Waiting Time: 6s
-     Total waiting time: 1
-     Waiting clients number: 1
-     Total service time: 0
-     Served clients number: 0
-Queue 5: [(32, 8, 5) (14, 10, 2) ] | Total Waiting Time: 7s
+Queue 4: [(3, 8, 5) ] | Total Waiting Time: 5s
      Total waiting time: 0
      Waiting clients number: 0
-     Total service time: 0
-     Served clients number: 0
+     Total service time: 3
+     Served clients number: 1
+Queue 5: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
 
 Time 11
-Waiting clients: (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(25, 6, 2) (46, 8, 7) (23, 10, 7) ] | Total Waiting Time: 16s
-     Total waiting time: 4
-     Waiting clients number: 2
-     Total service time: 3
-     Served clients number: 1
-Queue 2: [(8, 9, 6) (1, 10, 6) ] | Total Waiting Time: 12s
-     Total waiting time: 2
-     Waiting clients number: 2
-     Total service time: 7
-     Served clients number: 1
-Queue 3: [(12, 7, 1) (19, 9, 3) ] | Total Waiting Time: 4s
+Waiting clients: (41,12,3) (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(4, 10, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 3
+     Waiting clients number: 1
+     Total service time: 8
+     Served clients number: 3
+Queue 2: [] | Total Waiting Time: 0s
      Total waiting time: 2
      Waiting clients number: 1
-     Total service time: 2
-     Served clients number: 1
-Queue 4: [(50, 9, 5) (49, 11, 4) ] | Total Waiting Time: 9s
-     Total waiting time: 2
-     Waiting clients number: 2
+     Total service time: 8
+     Served clients number: 3
+Queue 3: [(42, 7, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 1
+     Waiting clients number: 0
      Total service time: 4
      Served clients number: 1
-Queue 5: [(32, 8, 4) (14, 10, 2) ] | Total Waiting Time: 6s
-     Total waiting time: 1
-     Waiting clients number: 1
-     Total service time: 0
-     Served clients number: 0
+Queue 4: [(3, 8, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
+Queue 5: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
 
 Time 12
-Waiting clients: (16,13,2) (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(25, 6, 1) (46, 8, 7) (23, 10, 7) ] | Total Waiting Time: 15s
-     Total waiting time: 6
-     Waiting clients number: 2
-     Total service time: 3
-     Served clients number: 1
-Queue 2: [(8, 9, 5) (1, 10, 6) ] | Total Waiting Time: 11s
+Waiting clients: (47,13,6) (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(4, 10, 3) ] | Total Waiting Time: 3s
      Total waiting time: 3
-     Waiting clients number: 2
-     Total service time: 7
-     Served clients number: 1
-Queue 3: [(19, 9, 3) ] | Total Waiting Time: 3s
-     Total waiting time: 3
-     Waiting clients number: 2
-     Total service time: 7
-     Served clients number: 2
-Queue 4: [(50, 9, 4) (49, 11, 4) ] | Total Waiting Time: 8s
-     Total waiting time: 3
-     Waiting clients number: 3
-     Total service time: 4
-     Served clients number: 1
-Queue 5: [(32, 8, 3) (14, 10, 2) ] | Total Waiting Time: 5s
+     Waiting clients number: 1
+     Total service time: 8
+     Served clients number: 3
+Queue 2: [(41, 12, 3) ] | Total Waiting Time: 3s
      Total waiting time: 2
      Waiting clients number: 1
-     Total service time: 0
-     Served clients number: 0
+     Total service time: 8
+     Served clients number: 3
+Queue 3: [(42, 7, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 4
+     Served clients number: 1
+Queue 4: [(3, 8, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
+Queue 5: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
 
 Time 13
-Waiting clients: (33,14,3) (41,14,3) (44,14,6) (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(46, 8, 7) (23, 10, 7) ] | Total Waiting Time: 14s
-     Total waiting time: 8
-     Waiting clients number: 3
-     Total service time: 10
-     Served clients number: 2
-Queue 2: [(8, 9, 4) (1, 10, 6) ] | Total Waiting Time: 10s
-     Total waiting time: 4
-     Waiting clients number: 2
-     Total service time: 7
-     Served clients number: 1
-Queue 3: [(19, 9, 2) (16, 13, 2) ] | Total Waiting Time: 4s
-     Total waiting time: 3
-     Waiting clients number: 2
-     Total service time: 7
-     Served clients number: 2
-Queue 4: [(50, 9, 3) (49, 11, 4) ] | Total Waiting Time: 7s
-     Total waiting time: 4
-     Waiting clients number: 3
-     Total service time: 4
-     Served clients number: 1
-Queue 5: [(32, 8, 2) (14, 10, 2) ] | Total Waiting Time: 4s
+Waiting clients: (15,14,5) (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(4, 10, 2) ] | Total Waiting Time: 2s
      Total waiting time: 3
      Waiting clients number: 1
-     Total service time: 0
-     Served clients number: 0
+     Total service time: 8
+     Served clients number: 3
+Queue 2: [(41, 12, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 8
+     Served clients number: 3
+Queue 3: [(42, 7, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 4
+     Served clients number: 1
+Queue 4: [(3, 8, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
+Queue 5: [(47, 13, 6) ] | Total Waiting Time: 6s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
 
 Time 14
-Waiting clients: (2,15,2) (15,15,4) (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(46, 8, 6) (23, 10, 7) (33, 14, 3) ] | Total Waiting Time: 16s
-     Total waiting time: 9
-     Waiting clients number: 3
-     Total service time: 10
-     Served clients number: 2
-Queue 2: [(8, 9, 3) (1, 10, 6) (41, 14, 3) ] | Total Waiting Time: 12s
-     Total waiting time: 5
-     Waiting clients number: 2
-     Total service time: 7
-     Served clients number: 1
-Queue 3: [(19, 9, 1) (16, 13, 2) (44, 14, 6) ] | Total Waiting Time: 9s
-     Total waiting time: 4
-     Waiting clients number: 3
-     Total service time: 7
-     Served clients number: 2
-Queue 4: [(50, 9, 2) (49, 11, 4) ] | Total Waiting Time: 6s
-     Total waiting time: 5
-     Waiting clients number: 3
+Waiting clients: (30,15,6) (37,15,2) (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(4, 10, 1) (15, 14, 5) ] | Total Waiting Time: 6s
+     Total waiting time: 3
+     Waiting clients number: 1
+     Total service time: 8
+     Served clients number: 3
+Queue 2: [(41, 12, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 8
+     Served clients number: 3
+Queue 3: [(42, 7, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 1
+     Waiting clients number: 0
      Total service time: 4
      Served clients number: 1
-Queue 5: [(32, 8, 1) (14, 10, 2) ] | Total Waiting Time: 3s
-     Total waiting time: 4
-     Waiting clients number: 1
-     Total service time: 0
-     Served clients number: 0
+Queue 4: [(3, 8, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
+Queue 5: [(47, 13, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
 
 Time 15
-Waiting clients: (6,16,1) (21,16,7) (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(46, 8, 5) (23, 10, 7) (33, 14, 3) ] | Total Waiting Time: 15s
-     Total waiting time: 11
-     Waiting clients number: 4
+Waiting clients: (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(15, 14, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 4
+     Waiting clients number: 1
+     Total service time: 13
+     Served clients number: 4
+Queue 2: [(30, 15, 6) ] | Total Waiting Time: 6s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 11
+     Served clients number: 4
+Queue 3: [(37, 15, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 11
+     Served clients number: 2
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
      Total service time: 10
      Served clients number: 2
-Queue 2: [(8, 9, 2) (1, 10, 6) (41, 14, 3) ] | Total Waiting Time: 11s
-     Total waiting time: 7
-     Waiting clients number: 3
-     Total service time: 7
-     Served clients number: 1
-Queue 3: [(16, 13, 2) (44, 14, 6) (15, 15, 4) ] | Total Waiting Time: 12s
-     Total waiting time: 6
-     Waiting clients number: 5
-     Total service time: 10
-     Served clients number: 3
-Queue 4: [(50, 9, 1) (49, 11, 4) ] | Total Waiting Time: 5s
-     Total waiting time: 6
-     Waiting clients number: 3
-     Total service time: 4
-     Served clients number: 1
-Queue 5: [(14, 10, 2) (2, 15, 2) ] | Total Waiting Time: 4s
-     Total waiting time: 5
-     Waiting clients number: 2
-     Total service time: 7
+Queue 5: [(47, 13, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
      Served clients number: 1
 
 Time 16
-Waiting clients: (31,17,5) (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(46, 8, 4) (23, 10, 7) (33, 14, 3) ] | Total Waiting Time: 14s
-     Total waiting time: 13
-     Waiting clients number: 4
+Waiting clients: (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(15, 14, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 4
+     Waiting clients number: 1
+     Total service time: 13
+     Served clients number: 4
+Queue 2: [(30, 15, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 11
+     Served clients number: 4
+Queue 3: [(37, 15, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 11
+     Served clients number: 2
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
      Total service time: 10
      Served clients number: 2
-Queue 2: [(8, 9, 1) (1, 10, 6) (41, 14, 3) ] | Total Waiting Time: 10s
-     Total waiting time: 9
-     Waiting clients number: 3
-     Total service time: 7
-     Served clients number: 1
-Queue 3: [(16, 13, 1) (44, 14, 6) (15, 15, 4) ] | Total Waiting Time: 11s
-     Total waiting time: 8
-     Waiting clients number: 6
-     Total service time: 10
-     Served clients number: 3
-Queue 4: [(49, 11, 4) (6, 16, 1) (21, 16, 7) ] | Total Waiting Time: 12s
-     Total waiting time: 7
-     Waiting clients number: 4
-     Total service time: 9
-     Served clients number: 2
-Queue 5: [(14, 10, 1) (2, 15, 2) ] | Total Waiting Time: 3s
-     Total waiting time: 6
-     Waiting clients number: 3
-     Total service time: 7
+Queue 5: [(47, 13, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
      Served clients number: 1
 
 Time 17
-Waiting clients: (18,18,3) (29,18,7) (42,18,5) (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(46, 8, 3) (23, 10, 7) (33, 14, 3) ] | Total Waiting Time: 13s
-     Total waiting time: 15
-     Waiting clients number: 4
-     Total service time: 10
-     Served clients number: 2
-Queue 2: [(1, 10, 6) (41, 14, 3) ] | Total Waiting Time: 9s
-     Total waiting time: 11
-     Waiting clients number: 4
-     Total service time: 14
-     Served clients number: 2
-Queue 3: [(44, 14, 6) (15, 15, 4) ] | Total Waiting Time: 10s
-     Total waiting time: 10
-     Waiting clients number: 7
-     Total service time: 12
+Waiting clients: (33,18,7) (39,18,5) (48,18,7) (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(15, 14, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 4
+     Waiting clients number: 1
+     Total service time: 13
      Served clients number: 4
-Queue 4: [(49, 11, 3) (6, 16, 1) (21, 16, 7) ] | Total Waiting Time: 11s
-     Total waiting time: 9
-     Waiting clients number: 6
-     Total service time: 9
-     Served clients number: 2
-Queue 5: [(2, 15, 2) (31, 17, 5) ] | Total Waiting Time: 7s
-     Total waiting time: 7
-     Waiting clients number: 4
-     Total service time: 9
-     Served clients number: 2
-
-Time 18
-Waiting clients: (28,19,1) (30,19,2) (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(46, 8, 2) (23, 10, 7) (33, 14, 3) ] | Total Waiting Time: 12s
-     Total waiting time: 17
-     Waiting clients number: 4
-     Total service time: 10
-     Served clients number: 2
-Queue 2: [(1, 10, 5) (41, 14, 3) (18, 18, 3) ] | Total Waiting Time: 11s
-     Total waiting time: 12
-     Waiting clients number: 4
-     Total service time: 14
-     Served clients number: 2
-Queue 3: [(44, 14, 5) (15, 15, 4) (29, 18, 7) ] | Total Waiting Time: 16s
-     Total waiting time: 11
-     Waiting clients number: 7
-     Total service time: 12
-     Served clients number: 4
-Queue 4: [(49, 11, 2) (6, 16, 1) (21, 16, 7) ] | Total Waiting Time: 10s
-     Total waiting time: 11
-     Waiting clients number: 6
-     Total service time: 9
-     Served clients number: 2
-Queue 5: [(2, 15, 1) (31, 17, 5) (42, 18, 5) ] | Total Waiting Time: 11s
-     Total waiting time: 8
-     Waiting clients number: 5
-     Total service time: 9
-     Served clients number: 2
-
-Time 19
-Waiting clients: (4,20,7) (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(46, 8, 1) (23, 10, 7) (33, 14, 3) (30, 19, 2) ] | Total Waiting Time: 13s
-     Total waiting time: 19
-     Waiting clients number: 4
-     Total service time: 10
-     Served clients number: 2
-Queue 2: [(1, 10, 4) (41, 14, 3) (18, 18, 3) ] | Total Waiting Time: 10s
-     Total waiting time: 14
-     Waiting clients number: 5
-     Total service time: 14
-     Served clients number: 2
-Queue 3: [(44, 14, 4) (15, 15, 4) (29, 18, 7) ] | Total Waiting Time: 15s
-     Total waiting time: 13
-     Waiting clients number: 8
-     Total service time: 12
-     Served clients number: 4
-Queue 4: [(49, 11, 1) (6, 16, 1) (21, 16, 7) ] | Total Waiting Time: 9s
-     Total waiting time: 13
-     Waiting clients number: 6
-     Total service time: 9
-     Served clients number: 2
-Queue 5: [(31, 17, 5) (42, 18, 5) (28, 19, 1) ] | Total Waiting Time: 11s
-     Total waiting time: 10
-     Waiting clients number: 7
+Queue 2: [(30, 15, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 2
+     Waiting clients number: 1
      Total service time: 11
-     Served clients number: 3
-
-Time 20
-Waiting clients: (45,21,6) (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(23, 10, 7) (33, 14, 3) (30, 19, 2) ] | Total Waiting Time: 12s
-     Total waiting time: 22
-     Waiting clients number: 6
-     Total service time: 17
-     Served clients number: 3
-Queue 2: [(1, 10, 3) (41, 14, 3) (18, 18, 3) ] | Total Waiting Time: 9s
-     Total waiting time: 16
-     Waiting clients number: 5
-     Total service time: 14
-     Served clients number: 2
-Queue 3: [(44, 14, 3) (15, 15, 4) (29, 18, 7) ] | Total Waiting Time: 14s
-     Total waiting time: 15
-     Waiting clients number: 8
-     Total service time: 12
      Served clients number: 4
-Queue 4: [(6, 16, 1) (21, 16, 7) (4, 20, 7) ] | Total Waiting Time: 15s
-     Total waiting time: 15
-     Waiting clients number: 7
+Queue 3: [] | Total Waiting Time: 0s
+     Total waiting time: 1
+     Waiting clients number: 0
      Total service time: 13
      Served clients number: 3
-Queue 5: [(31, 17, 4) (42, 18, 5) (28, 19, 1) ] | Total Waiting Time: 10s
-     Total waiting time: 12
-     Waiting clients number: 8
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
+     Served clients number: 2
+Queue 5: [(47, 13, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
+
+Time 18
+Waiting clients: (5,19,1) (32,19,1) (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(15, 14, 2) (48, 18, 7) ] | Total Waiting Time: 9s
+     Total waiting time: 4
+     Waiting clients number: 1
+     Total service time: 13
+     Served clients number: 4
+Queue 2: [(30, 15, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 2
+     Waiting clients number: 1
      Total service time: 11
+     Served clients number: 4
+Queue 3: [(33, 18, 7) ] | Total Waiting Time: 7s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 13
+     Served clients number: 3
+Queue 4: [(39, 18, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
+     Served clients number: 2
+Queue 5: [(47, 13, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 3
+     Served clients number: 1
+
+Time 19
+Waiting clients: (29,20,6) (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(15, 14, 1) (48, 18, 7) ] | Total Waiting Time: 8s
+     Total waiting time: 5
+     Waiting clients number: 2
+     Total service time: 13
+     Served clients number: 4
+Queue 2: [(30, 15, 2) (32, 19, 1) ] | Total Waiting Time: 3s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 11
+     Served clients number: 4
+Queue 3: [(33, 18, 6) ] | Total Waiting Time: 6s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 13
+     Served clients number: 3
+Queue 4: [(39, 18, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
+     Served clients number: 2
+Queue 5: [(5, 19, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 9
+     Served clients number: 2
+
+Time 20
+Waiting clients: (24,21,5) (25,21,2) (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(48, 18, 7) ] | Total Waiting Time: 7s
+     Total waiting time: 6
+     Waiting clients number: 2
+     Total service time: 18
+     Served clients number: 5
+Queue 2: [(30, 15, 1) (32, 19, 1) ] | Total Waiting Time: 2s
+     Total waiting time: 3
+     Waiting clients number: 2
+     Total service time: 11
+     Served clients number: 4
+Queue 3: [(33, 18, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 13
+     Served clients number: 3
+Queue 4: [(39, 18, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
+     Served clients number: 2
+Queue 5: [(29, 20, 6) ] | Total Waiting Time: 6s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
      Served clients number: 3
 
 Time 21
-Waiting clients: (38,22,4) (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(23, 10, 6) (33, 14, 3) (30, 19, 2) ] | Total Waiting Time: 11s
-     Total waiting time: 24
-     Waiting clients number: 6
+Waiting clients: (14,22,3) (50,22,7) (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(48, 18, 6) (24, 21, 5) ] | Total Waiting Time: 11s
+     Total waiting time: 6
+     Waiting clients number: 2
+     Total service time: 18
+     Served clients number: 5
+Queue 2: [(32, 19, 1) (25, 21, 2) ] | Total Waiting Time: 3s
+     Total waiting time: 4
+     Waiting clients number: 2
      Total service time: 17
+     Served clients number: 5
+Queue 3: [(33, 18, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 13
      Served clients number: 3
-Queue 2: [(1, 10, 2) (41, 14, 3) (18, 18, 3) ] | Total Waiting Time: 8s
-     Total waiting time: 18
-     Waiting clients number: 5
-     Total service time: 14
+Queue 4: [(39, 18, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
      Served clients number: 2
-Queue 3: [(44, 14, 2) (15, 15, 4) (29, 18, 7) ] | Total Waiting Time: 13s
-     Total waiting time: 17
-     Waiting clients number: 8
-     Total service time: 12
-     Served clients number: 4
-Queue 4: [(21, 16, 7) (4, 20, 7) (45, 21, 6) ] | Total Waiting Time: 20s
-     Total waiting time: 17
-     Waiting clients number: 9
-     Total service time: 14
-     Served clients number: 4
-Queue 5: [(31, 17, 3) (42, 18, 5) (28, 19, 1) ] | Total Waiting Time: 9s
-     Total waiting time: 14
-     Waiting clients number: 8
-     Total service time: 11
+Queue 5: [(29, 20, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
      Served clients number: 3
 
 Time 22
-Waiting clients: (9,23,4) (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(23, 10, 5) (33, 14, 3) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 14s
-     Total waiting time: 26
-     Waiting clients number: 6
-     Total service time: 17
+Waiting clients: (20,23,2) (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(48, 18, 5) (24, 21, 5) ] | Total Waiting Time: 10s
+     Total waiting time: 7
+     Waiting clients number: 3
+     Total service time: 18
+     Served clients number: 5
+Queue 2: [(25, 21, 2) (14, 22, 3) ] | Total Waiting Time: 5s
+     Total waiting time: 5
+     Waiting clients number: 2
+     Total service time: 18
+     Served clients number: 6
+Queue 3: [(33, 18, 3) (50, 22, 7) ] | Total Waiting Time: 10s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 13
      Served clients number: 3
-Queue 2: [(1, 10, 1) (41, 14, 3) (18, 18, 3) ] | Total Waiting Time: 7s
-     Total waiting time: 20
-     Waiting clients number: 5
-     Total service time: 14
+Queue 4: [(39, 18, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
      Served clients number: 2
-Queue 3: [(44, 14, 1) (15, 15, 4) (29, 18, 7) ] | Total Waiting Time: 12s
-     Total waiting time: 19
-     Waiting clients number: 8
-     Total service time: 12
-     Served clients number: 4
-Queue 4: [(21, 16, 6) (4, 20, 7) (45, 21, 6) ] | Total Waiting Time: 19s
-     Total waiting time: 19
-     Waiting clients number: 10
-     Total service time: 14
-     Served clients number: 4
-Queue 5: [(31, 17, 2) (42, 18, 5) (28, 19, 1) ] | Total Waiting Time: 8s
-     Total waiting time: 16
-     Waiting clients number: 8
-     Total service time: 11
+Queue 5: [(29, 20, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
      Served clients number: 3
 
 Time 23
-Waiting clients: (10,24,1) (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(23, 10, 4) (33, 14, 3) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 13s
-     Total waiting time: 29
-     Waiting clients number: 7
-     Total service time: 17
-     Served clients number: 3
-Queue 2: [(41, 14, 3) (18, 18, 3) (9, 23, 4) ] | Total Waiting Time: 10s
-     Total waiting time: 22
-     Waiting clients number: 6
-     Total service time: 20
-     Served clients number: 3
-Queue 3: [(15, 15, 4) (29, 18, 7) ] | Total Waiting Time: 11s
-     Total waiting time: 21
-     Waiting clients number: 9
+Waiting clients: (13,24,7) (34,24,5) (46,24,2) (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(48, 18, 4) (24, 21, 5) ] | Total Waiting Time: 9s
+     Total waiting time: 8
+     Waiting clients number: 3
      Total service time: 18
      Served clients number: 5
-Queue 4: [(21, 16, 5) (4, 20, 7) (45, 21, 6) ] | Total Waiting Time: 18s
-     Total waiting time: 21
-     Waiting clients number: 10
-     Total service time: 14
-     Served clients number: 4
-Queue 5: [(31, 17, 1) (42, 18, 5) (28, 19, 1) ] | Total Waiting Time: 7s
-     Total waiting time: 18
-     Waiting clients number: 8
-     Total service time: 11
+Queue 2: [(25, 21, 1) (14, 22, 3) ] | Total Waiting Time: 4s
+     Total waiting time: 6
+     Waiting clients number: 3
+     Total service time: 18
+     Served clients number: 6
+Queue 3: [(33, 18, 2) (50, 22, 7) ] | Total Waiting Time: 9s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 13
+     Served clients number: 3
+Queue 4: [(20, 23, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 15
+     Served clients number: 3
+Queue 5: [(29, 20, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
      Served clients number: 3
 
 Time 24
-Waiting clients: (20,25,6) (27,25,3) (34,25,3) (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(23, 10, 3) (33, 14, 3) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 12s
-     Total waiting time: 32
-     Waiting clients number: 7
-     Total service time: 17
-     Served clients number: 3
-Queue 2: [(41, 14, 2) (18, 18, 3) (9, 23, 4) ] | Total Waiting Time: 9s
-     Total waiting time: 24
-     Waiting clients number: 7
-     Total service time: 20
-     Served clients number: 3
-Queue 3: [(15, 15, 3) (29, 18, 7) (10, 24, 1) ] | Total Waiting Time: 11s
-     Total waiting time: 22
-     Waiting clients number: 9
+Waiting clients: (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(48, 18, 3) (24, 21, 5) ] | Total Waiting Time: 8s
+     Total waiting time: 9
+     Waiting clients number: 3
      Total service time: 18
      Served clients number: 5
-Queue 4: [(21, 16, 4) (4, 20, 7) (45, 21, 6) ] | Total Waiting Time: 17s
-     Total waiting time: 23
-     Waiting clients number: 10
-     Total service time: 14
-     Served clients number: 4
-Queue 5: [(42, 18, 5) (28, 19, 1) ] | Total Waiting Time: 6s
-     Total waiting time: 20
-     Waiting clients number: 9
-     Total service time: 16
-     Served clients number: 4
+Queue 2: [(14, 22, 3) (13, 24, 7) ] | Total Waiting Time: 10s
+     Total waiting time: 7
+     Waiting clients number: 3
+     Total service time: 20
+     Served clients number: 7
+Queue 3: [(33, 18, 1) (50, 22, 7) ] | Total Waiting Time: 8s
+     Total waiting time: 3
+     Waiting clients number: 1
+     Total service time: 13
+     Served clients number: 3
+Queue 4: [(20, 23, 1) (34, 24, 5) ] | Total Waiting Time: 6s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 15
+     Served clients number: 3
+Queue 5: [(29, 20, 2) (46, 24, 2) ] | Total Waiting Time: 4s
+     Total waiting time: 0
+     Waiting clients number: 0
+     Total service time: 10
+     Served clients number: 3
 
 Time 25
-Waiting clients: (26,26,2) (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(23, 10, 2) (33, 14, 3) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 11s
-     Total waiting time: 35
-     Waiting clients number: 7
-     Total service time: 17
-     Served clients number: 3
-Queue 2: [(41, 14, 1) (18, 18, 3) (9, 23, 4) (27, 25, 3) ] | Total Waiting Time: 11s
-     Total waiting time: 26
-     Waiting clients number: 7
-     Total service time: 20
-     Served clients number: 3
-Queue 3: [(15, 15, 2) (29, 18, 7) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 13s
-     Total waiting time: 24
-     Waiting clients number: 10
+Waiting clients: (19,26,7) (36,26,7) (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(48, 18, 2) (24, 21, 5) ] | Total Waiting Time: 7s
+     Total waiting time: 10
+     Waiting clients number: 3
      Total service time: 18
      Served clients number: 5
-Queue 4: [(21, 16, 3) (4, 20, 7) (45, 21, 6) ] | Total Waiting Time: 16s
-     Total waiting time: 25
-     Waiting clients number: 10
-     Total service time: 14
+Queue 2: [(14, 22, 2) (13, 24, 7) ] | Total Waiting Time: 9s
+     Total waiting time: 8
+     Waiting clients number: 4
+     Total service time: 20
+     Served clients number: 7
+Queue 3: [(50, 22, 7) ] | Total Waiting Time: 7s
+     Total waiting time: 4
+     Waiting clients number: 1
+     Total service time: 20
      Served clients number: 4
-Queue 5: [(42, 18, 4) (28, 19, 1) (20, 25, 6) ] | Total Waiting Time: 11s
-     Total waiting time: 21
-     Waiting clients number: 9
-     Total service time: 16
+Queue 4: [(34, 24, 5) ] | Total Waiting Time: 5s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 17
      Served clients number: 4
+Queue 5: [(29, 20, 1) (46, 24, 2) ] | Total Waiting Time: 3s
+     Total waiting time: 1
+     Waiting clients number: 1
+     Total service time: 10
+     Served clients number: 3
 
 Time 26
-Waiting clients: (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(23, 10, 1) (33, 14, 3) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 10s
-     Total waiting time: 38
-     Waiting clients number: 7
-     Total service time: 17
-     Served clients number: 3
-Queue 2: [(18, 18, 3) (9, 23, 4) (27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 12s
-     Total waiting time: 29
-     Waiting clients number: 9
-     Total service time: 23
-     Served clients number: 4
-Queue 3: [(15, 15, 1) (29, 18, 7) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 12s
-     Total waiting time: 27
-     Waiting clients number: 11
+Waiting clients: (11,27,7) (18,27,5) (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(48, 18, 1) (24, 21, 5) ] | Total Waiting Time: 6s
+     Total waiting time: 11
+     Waiting clients number: 3
      Total service time: 18
      Served clients number: 5
-Queue 4: [(21, 16, 2) (4, 20, 7) (45, 21, 6) ] | Total Waiting Time: 15s
-     Total waiting time: 27
-     Waiting clients number: 10
-     Total service time: 14
+Queue 2: [(14, 22, 1) (13, 24, 7) ] | Total Waiting Time: 8s
+     Total waiting time: 9
+     Waiting clients number: 4
+     Total service time: 20
+     Served clients number: 7
+Queue 3: [(50, 22, 6) (19, 26, 7) ] | Total Waiting Time: 13s
+     Total waiting time: 4
+     Waiting clients number: 1
+     Total service time: 20
      Served clients number: 4
-Queue 5: [(42, 18, 3) (28, 19, 1) (20, 25, 6) ] | Total Waiting Time: 10s
-     Total waiting time: 23
-     Waiting clients number: 10
+Queue 4: [(34, 24, 4) (36, 26, 7) ] | Total Waiting Time: 11s
+     Total waiting time: 1
+     Waiting clients number: 0
+     Total service time: 17
+     Served clients number: 4
+Queue 5: [(46, 24, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 2
+     Waiting clients number: 1
      Total service time: 16
      Served clients number: 4
 
 Time 27
-Waiting clients: (40,28,7) (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(33, 14, 3) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 9s
-     Total waiting time: 41
-     Waiting clients number: 8
-     Total service time: 24
-     Served clients number: 4
-Queue 2: [(18, 18, 2) (9, 23, 4) (27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 11s
-     Total waiting time: 32
-     Waiting clients number: 10
-     Total service time: 23
-     Served clients number: 4
-Queue 3: [(29, 18, 7) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 11s
-     Total waiting time: 30
-     Waiting clients number: 12
-     Total service time: 22
+Waiting clients: (9,28,6) (21,28,4) (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(24, 21, 5) (11, 27, 7) ] | Total Waiting Time: 12s
+     Total waiting time: 12
+     Waiting clients number: 3
+     Total service time: 25
      Served clients number: 6
-Queue 4: [(21, 16, 1) (4, 20, 7) (45, 21, 6) ] | Total Waiting Time: 14s
-     Total waiting time: 29
-     Waiting clients number: 10
-     Total service time: 14
+Queue 2: [(13, 24, 7) (18, 27, 5) ] | Total Waiting Time: 12s
+     Total waiting time: 10
+     Waiting clients number: 4
+     Total service time: 23
+     Served clients number: 8
+Queue 3: [(50, 22, 5) (19, 26, 7) ] | Total Waiting Time: 12s
+     Total waiting time: 5
+     Waiting clients number: 2
+     Total service time: 20
      Served clients number: 4
-Queue 5: [(42, 18, 2) (28, 19, 1) (20, 25, 6) ] | Total Waiting Time: 9s
-     Total waiting time: 25
-     Waiting clients number: 10
+Queue 4: [(34, 24, 3) (36, 26, 7) ] | Total Waiting Time: 10s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 17
+     Served clients number: 4
+Queue 5: [(46, 24, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 2
+     Waiting clients number: 1
      Total service time: 16
      Served clients number: 4
 
 Time 28
-Waiting clients: (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(33, 14, 2) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 8s
-     Total waiting time: 43
-     Waiting clients number: 8
-     Total service time: 24
-     Served clients number: 4
-Queue 2: [(18, 18, 1) (9, 23, 4) (27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 10s
-     Total waiting time: 35
-     Waiting clients number: 10
-     Total service time: 23
-     Served clients number: 4
-Queue 3: [(29, 18, 6) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 10s
-     Total waiting time: 32
-     Waiting clients number: 12
-     Total service time: 22
+Waiting clients: (2,29,2) (7,29,1) (16,29,6) (49,29,3) (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(24, 21, 4) (11, 27, 7) ] | Total Waiting Time: 11s
+     Total waiting time: 13
+     Waiting clients number: 4
+     Total service time: 25
      Served clients number: 6
-Queue 4: [(4, 20, 7) (45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 20s
-     Total waiting time: 31
-     Waiting clients number: 11
-     Total service time: 21
-     Served clients number: 5
-Queue 5: [(42, 18, 1) (28, 19, 1) (20, 25, 6) ] | Total Waiting Time: 8s
-     Total waiting time: 27
-     Waiting clients number: 10
-     Total service time: 16
+Queue 2: [(13, 24, 6) (18, 27, 5) ] | Total Waiting Time: 11s
+     Total waiting time: 11
+     Waiting clients number: 5
+     Total service time: 23
+     Served clients number: 8
+Queue 3: [(50, 22, 4) (19, 26, 7) ] | Total Waiting Time: 11s
+     Total waiting time: 6
+     Waiting clients number: 2
+     Total service time: 20
      Served clients number: 4
+Queue 4: [(34, 24, 2) (36, 26, 7) ] | Total Waiting Time: 9s
+     Total waiting time: 3
+     Waiting clients number: 1
+     Total service time: 17
+     Served clients number: 4
+Queue 5: [(9, 28, 6) (21, 28, 4) ] | Total Waiting Time: 10s
+     Total waiting time: 2
+     Waiting clients number: 1
+     Total service time: 18
+     Served clients number: 5
 
 Time 29
-Waiting clients: (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(33, 14, 1) (30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 7s
-     Total waiting time: 45
-     Waiting clients number: 8
-     Total service time: 24
-     Served clients number: 4
-Queue 2: [(9, 23, 4) (27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 9s
-     Total waiting time: 38
-     Waiting clients number: 11
-     Total service time: 26
-     Served clients number: 5
-Queue 3: [(29, 18, 5) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 9s
-     Total waiting time: 34
-     Waiting clients number: 12
-     Total service time: 22
+Waiting clients: (12,30,3) (23,30,6) (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(24, 21, 3) (11, 27, 7) (2, 29, 2) ] | Total Waiting Time: 12s
+     Total waiting time: 14
+     Waiting clients number: 4
+     Total service time: 25
      Served clients number: 6
-Queue 4: [(4, 20, 6) (45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 19s
-     Total waiting time: 33
-     Waiting clients number: 12
-     Total service time: 21
-     Served clients number: 5
-Queue 5: [(28, 19, 1) (20, 25, 6) ] | Total Waiting Time: 7s
-     Total waiting time: 29
-     Waiting clients number: 11
-     Total service time: 21
+Queue 2: [(13, 24, 5) (18, 27, 5) (7, 29, 1) ] | Total Waiting Time: 11s
+     Total waiting time: 12
+     Waiting clients number: 5
+     Total service time: 23
+     Served clients number: 8
+Queue 3: [(50, 22, 3) (19, 26, 7) (16, 29, 6) ] | Total Waiting Time: 16s
+     Total waiting time: 7
+     Waiting clients number: 2
+     Total service time: 20
+     Served clients number: 4
+Queue 4: [(34, 24, 1) (36, 26, 7) (49, 29, 3) ] | Total Waiting Time: 11s
+     Total waiting time: 4
+     Waiting clients number: 1
+     Total service time: 17
+     Served clients number: 4
+Queue 5: [(9, 28, 5) (21, 28, 4) ] | Total Waiting Time: 9s
+     Total waiting time: 3
+     Waiting clients number: 2
+     Total service time: 18
      Served clients number: 5
 
 Time 30
-Waiting clients: (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(30, 19, 2) (38, 22, 4) ] | Total Waiting Time: 6s
-     Total waiting time: 47
-     Waiting clients number: 9
-     Total service time: 27
-     Served clients number: 5
-Queue 2: [(9, 23, 3) (27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 8s
-     Total waiting time: 40
-     Waiting clients number: 11
-     Total service time: 26
-     Served clients number: 5
-Queue 3: [(29, 18, 4) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 8s
-     Total waiting time: 36
-     Waiting clients number: 12
-     Total service time: 22
+Waiting clients: (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(24, 21, 2) (11, 27, 7) (2, 29, 2) ] | Total Waiting Time: 11s
+     Total waiting time: 16
+     Waiting clients number: 5
+     Total service time: 25
      Served clients number: 6
-Queue 4: [(4, 20, 5) (45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 18s
-     Total waiting time: 35
-     Waiting clients number: 12
-     Total service time: 21
-     Served clients number: 5
-Queue 5: [(20, 25, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 30
-     Waiting clients number: 12
+Queue 2: [(13, 24, 4) (18, 27, 5) (7, 29, 1) ] | Total Waiting Time: 10s
+     Total waiting time: 14
+     Waiting clients number: 6
+     Total service time: 23
+     Served clients number: 8
+Queue 3: [(50, 22, 2) (19, 26, 7) (16, 29, 6) ] | Total Waiting Time: 15s
+     Total waiting time: 9
+     Waiting clients number: 3
+     Total service time: 20
+     Served clients number: 4
+Queue 4: [(36, 26, 7) (49, 29, 3) (12, 30, 3) ] | Total Waiting Time: 13s
+     Total waiting time: 6
+     Waiting clients number: 2
      Total service time: 22
-     Served clients number: 6
+     Served clients number: 5
+Queue 5: [(9, 28, 4) (21, 28, 4) (23, 30, 6) ] | Total Waiting Time: 14s
+     Total waiting time: 4
+     Waiting clients number: 2
+     Total service time: 18
+     Served clients number: 5
 
 Time 31
-Waiting clients: (47,32,7) (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(30, 19, 1) (38, 22, 4) ] | Total Waiting Time: 5s
-     Total waiting time: 48
-     Waiting clients number: 9
-     Total service time: 27
-     Served clients number: 5
-Queue 2: [(9, 23, 2) (27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 7s
-     Total waiting time: 42
-     Waiting clients number: 11
-     Total service time: 26
-     Served clients number: 5
-Queue 3: [(29, 18, 3) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 7s
-     Total waiting time: 38
-     Waiting clients number: 12
-     Total service time: 22
+Waiting clients: (27,32,6) (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(24, 21, 1) (11, 27, 7) (2, 29, 2) ] | Total Waiting Time: 10s
+     Total waiting time: 18
+     Waiting clients number: 5
+     Total service time: 25
      Served clients number: 6
-Queue 4: [(4, 20, 4) (45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 17s
-     Total waiting time: 37
-     Waiting clients number: 12
-     Total service time: 21
-     Served clients number: 5
-Queue 5: [(20, 25, 5) ] | Total Waiting Time: 5s
-     Total waiting time: 30
-     Waiting clients number: 12
+Queue 2: [(13, 24, 3) (18, 27, 5) (7, 29, 1) ] | Total Waiting Time: 9s
+     Total waiting time: 16
+     Waiting clients number: 6
+     Total service time: 23
+     Served clients number: 8
+Queue 3: [(50, 22, 1) (19, 26, 7) (16, 29, 6) ] | Total Waiting Time: 14s
+     Total waiting time: 11
+     Waiting clients number: 3
+     Total service time: 20
+     Served clients number: 4
+Queue 4: [(36, 26, 6) (49, 29, 3) (12, 30, 3) ] | Total Waiting Time: 12s
+     Total waiting time: 8
+     Waiting clients number: 3
      Total service time: 22
-     Served clients number: 6
+     Served clients number: 5
+Queue 5: [(9, 28, 3) (21, 28, 4) (23, 30, 6) ] | Total Waiting Time: 13s
+     Total waiting time: 6
+     Waiting clients number: 3
+     Total service time: 18
+     Served clients number: 5
 
 Time 32
-Waiting clients: (11,33,6) (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(38, 22, 4) (47, 32, 7) ] | Total Waiting Time: 11s
-     Total waiting time: 49
-     Waiting clients number: 10
-     Total service time: 29
-     Served clients number: 6
-Queue 2: [(9, 23, 1) (27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 6s
-     Total waiting time: 44
-     Waiting clients number: 11
-     Total service time: 26
+Waiting clients: (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(11, 27, 7) (2, 29, 2) (27, 32, 6) ] | Total Waiting Time: 15s
+     Total waiting time: 20
+     Waiting clients number: 5
+     Total service time: 30
+     Served clients number: 7
+Queue 2: [(13, 24, 2) (18, 27, 5) (7, 29, 1) ] | Total Waiting Time: 8s
+     Total waiting time: 18
+     Waiting clients number: 6
+     Total service time: 23
+     Served clients number: 8
+Queue 3: [(19, 26, 7) (16, 29, 6) ] | Total Waiting Time: 13s
+     Total waiting time: 13
+     Waiting clients number: 3
+     Total service time: 27
      Served clients number: 5
-Queue 3: [(29, 18, 2) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 6s
-     Total waiting time: 40
-     Waiting clients number: 12
+Queue 4: [(36, 26, 5) (49, 29, 3) (12, 30, 3) ] | Total Waiting Time: 11s
+     Total waiting time: 10
+     Waiting clients number: 3
      Total service time: 22
-     Served clients number: 6
-Queue 4: [(4, 20, 3) (45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 16s
-     Total waiting time: 39
-     Waiting clients number: 12
-     Total service time: 21
      Served clients number: 5
-Queue 5: [(20, 25, 4) ] | Total Waiting Time: 4s
-     Total waiting time: 30
-     Waiting clients number: 12
-     Total service time: 22
-     Served clients number: 6
+Queue 5: [(9, 28, 2) (21, 28, 4) (23, 30, 6) ] | Total Waiting Time: 12s
+     Total waiting time: 8
+     Waiting clients number: 3
+     Total service time: 18
+     Served clients number: 5
 
 Time 33
-Waiting clients: (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(38, 22, 3) (47, 32, 7) ] | Total Waiting Time: 10s
-     Total waiting time: 50
-     Waiting clients number: 11
-     Total service time: 29
-     Served clients number: 6
-Queue 2: [(27, 25, 3) (26, 26, 2) ] | Total Waiting Time: 5s
-     Total waiting time: 46
-     Waiting clients number: 12
+Waiting clients: (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(11, 27, 6) (2, 29, 2) (27, 32, 6) ] | Total Waiting Time: 14s
+     Total waiting time: 22
+     Waiting clients number: 6
      Total service time: 30
-     Served clients number: 6
-Queue 3: [(29, 18, 1) (10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 5s
-     Total waiting time: 42
-     Waiting clients number: 12
-     Total service time: 22
-     Served clients number: 6
-Queue 4: [(4, 20, 2) (45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 15s
-     Total waiting time: 41
-     Waiting clients number: 12
-     Total service time: 21
+     Served clients number: 7
+Queue 2: [(13, 24, 1) (18, 27, 5) (7, 29, 1) ] | Total Waiting Time: 7s
+     Total waiting time: 20
+     Waiting clients number: 6
+     Total service time: 23
+     Served clients number: 8
+Queue 3: [(19, 26, 6) (16, 29, 6) ] | Total Waiting Time: 12s
+     Total waiting time: 14
+     Waiting clients number: 3
+     Total service time: 27
      Served clients number: 5
-Queue 5: [(20, 25, 3) (11, 33, 6) ] | Total Waiting Time: 9s
-     Total waiting time: 30
-     Waiting clients number: 12
+Queue 4: [(36, 26, 4) (49, 29, 3) (12, 30, 3) ] | Total Waiting Time: 10s
+     Total waiting time: 12
+     Waiting clients number: 3
      Total service time: 22
-     Served clients number: 6
+     Served clients number: 5
+Queue 5: [(9, 28, 1) (21, 28, 4) (23, 30, 6) ] | Total Waiting Time: 11s
+     Total waiting time: 10
+     Waiting clients number: 3
+     Total service time: 18
+     Served clients number: 5
 
 Time 34
-Waiting clients: (24,35,2) (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(38, 22, 2) (47, 32, 7) ] | Total Waiting Time: 9s
-     Total waiting time: 51
-     Waiting clients number: 11
-     Total service time: 29
-     Served clients number: 6
-Queue 2: [(27, 25, 2) (26, 26, 2) ] | Total Waiting Time: 4s
-     Total waiting time: 47
-     Waiting clients number: 12
+Waiting clients: (6,35,2) (28,35,3) (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(11, 27, 5) (2, 29, 2) (27, 32, 6) ] | Total Waiting Time: 13s
+     Total waiting time: 24
+     Waiting clients number: 6
      Total service time: 30
-     Served clients number: 6
-Queue 3: [(10, 24, 1) (34, 25, 3) ] | Total Waiting Time: 4s
-     Total waiting time: 44
-     Waiting clients number: 13
-     Total service time: 29
      Served clients number: 7
-Queue 4: [(4, 20, 1) (45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 14s
-     Total waiting time: 43
-     Waiting clients number: 12
-     Total service time: 21
+Queue 2: [(18, 27, 5) (7, 29, 1) ] | Total Waiting Time: 6s
+     Total waiting time: 22
+     Waiting clients number: 6
+     Total service time: 30
+     Served clients number: 9
+Queue 3: [(19, 26, 5) (16, 29, 6) ] | Total Waiting Time: 11s
+     Total waiting time: 15
+     Waiting clients number: 3
+     Total service time: 27
      Served clients number: 5
-Queue 5: [(20, 25, 2) (11, 33, 6) ] | Total Waiting Time: 8s
-     Total waiting time: 31
-     Waiting clients number: 13
+Queue 4: [(36, 26, 3) (49, 29, 3) (12, 30, 3) ] | Total Waiting Time: 9s
+     Total waiting time: 14
+     Waiting clients number: 3
      Total service time: 22
+     Served clients number: 5
+Queue 5: [(21, 28, 4) (23, 30, 6) ] | Total Waiting Time: 10s
+     Total waiting time: 12
+     Waiting clients number: 3
+     Total service time: 24
      Served clients number: 6
 
 Time 35
-Waiting clients: (3,36,4) (7,36,7) (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(38, 22, 1) (47, 32, 7) ] | Total Waiting Time: 8s
-     Total waiting time: 52
-     Waiting clients number: 11
-     Total service time: 29
-     Served clients number: 6
-Queue 2: [(27, 25, 1) (26, 26, 2) ] | Total Waiting Time: 3s
-     Total waiting time: 48
-     Waiting clients number: 12
+Waiting clients: (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(11, 27, 4) (2, 29, 2) (27, 32, 6) ] | Total Waiting Time: 12s
+     Total waiting time: 26
+     Waiting clients number: 6
      Total service time: 30
-     Served clients number: 6
-Queue 3: [(34, 25, 3) (24, 35, 2) ] | Total Waiting Time: 5s
-     Total waiting time: 45
-     Waiting clients number: 14
+     Served clients number: 7
+Queue 2: [(18, 27, 4) (7, 29, 1) (6, 35, 2) ] | Total Waiting Time: 7s
+     Total waiting time: 23
+     Waiting clients number: 6
      Total service time: 30
-     Served clients number: 8
-Queue 4: [(45, 21, 6) (40, 28, 7) ] | Total Waiting Time: 13s
-     Total waiting time: 45
-     Waiting clients number: 13
-     Total service time: 28
-     Served clients number: 6
-Queue 5: [(20, 25, 1) (11, 33, 6) ] | Total Waiting Time: 7s
-     Total waiting time: 32
-     Waiting clients number: 13
+     Served clients number: 9
+Queue 3: [(19, 26, 4) (16, 29, 6) (28, 35, 3) ] | Total Waiting Time: 13s
+     Total waiting time: 16
+     Waiting clients number: 3
+     Total service time: 27
+     Served clients number: 5
+Queue 4: [(36, 26, 2) (49, 29, 3) (12, 30, 3) ] | Total Waiting Time: 8s
+     Total waiting time: 16
+     Waiting clients number: 3
      Total service time: 22
+     Served clients number: 5
+Queue 5: [(21, 28, 3) (23, 30, 6) ] | Total Waiting Time: 9s
+     Total waiting time: 13
+     Waiting clients number: 3
+     Total service time: 24
      Served clients number: 6
 
 Time 36
-Waiting clients: (39,37,6) (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(47, 32, 7) (3, 36, 4) ] | Total Waiting Time: 11s
-     Total waiting time: 53
-     Waiting clients number: 12
-     Total service time: 33
-     Served clients number: 7
-Queue 2: [(26, 26, 2) (7, 36, 7) ] | Total Waiting Time: 9s
-     Total waiting time: 49
-     Waiting clients number: 13
-     Total service time: 33
-     Served clients number: 7
-Queue 3: [(34, 25, 2) (24, 35, 2) ] | Total Waiting Time: 4s
-     Total waiting time: 46
-     Waiting clients number: 15
+Waiting clients: (8,37,1) (44,37,3) (1,39,4) (43,39,3) 
+Queue 1: [(11, 27, 3) (2, 29, 2) (27, 32, 6) ] | Total Waiting Time: 11s
+     Total waiting time: 28
+     Waiting clients number: 6
      Total service time: 30
-     Served clients number: 8
-Queue 4: [(45, 21, 5) (40, 28, 7) ] | Total Waiting Time: 12s
-     Total waiting time: 46
-     Waiting clients number: 13
-     Total service time: 28
-     Served clients number: 6
-Queue 5: [(11, 33, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 33
-     Waiting clients number: 14
-     Total service time: 28
      Served clients number: 7
+Queue 2: [(18, 27, 3) (7, 29, 1) (6, 35, 2) ] | Total Waiting Time: 6s
+     Total waiting time: 25
+     Waiting clients number: 7
+     Total service time: 30
+     Served clients number: 9
+Queue 3: [(19, 26, 3) (16, 29, 6) (28, 35, 3) ] | Total Waiting Time: 12s
+     Total waiting time: 18
+     Waiting clients number: 4
+     Total service time: 27
+     Served clients number: 5
+Queue 4: [(36, 26, 1) (49, 29, 3) (12, 30, 3) ] | Total Waiting Time: 7s
+     Total waiting time: 18
+     Waiting clients number: 3
+     Total service time: 22
+     Served clients number: 5
+Queue 5: [(21, 28, 2) (23, 30, 6) ] | Total Waiting Time: 8s
+     Total waiting time: 14
+     Waiting clients number: 3
+     Total service time: 24
+     Served clients number: 6
 
 Time 37
-Waiting clients: (5,38,1) (22,38,3) (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(47, 32, 6) (3, 36, 4) ] | Total Waiting Time: 10s
-     Total waiting time: 54
-     Waiting clients number: 13
-     Total service time: 33
-     Served clients number: 7
-Queue 2: [(26, 26, 1) (7, 36, 7) ] | Total Waiting Time: 8s
-     Total waiting time: 50
-     Waiting clients number: 14
-     Total service time: 33
-     Served clients number: 7
-Queue 3: [(34, 25, 1) (24, 35, 2) ] | Total Waiting Time: 3s
-     Total waiting time: 47
-     Waiting clients number: 15
+Waiting clients: (1,39,4) (43,39,3) 
+Queue 1: [(11, 27, 2) (2, 29, 2) (27, 32, 6) ] | Total Waiting Time: 10s
+     Total waiting time: 30
+     Waiting clients number: 6
      Total service time: 30
-     Served clients number: 8
-Queue 4: [(45, 21, 4) (40, 28, 7) ] | Total Waiting Time: 11s
-     Total waiting time: 47
-     Waiting clients number: 13
-     Total service time: 28
-     Served clients number: 6
-Queue 5: [(11, 33, 5) (39, 37, 6) ] | Total Waiting Time: 11s
-     Total waiting time: 33
-     Waiting clients number: 14
-     Total service time: 28
      Served clients number: 7
+Queue 2: [(18, 27, 2) (7, 29, 1) (6, 35, 2) ] | Total Waiting Time: 5s
+     Total waiting time: 27
+     Waiting clients number: 7
+     Total service time: 30
+     Served clients number: 9
+Queue 3: [(19, 26, 2) (16, 29, 6) (28, 35, 3) ] | Total Waiting Time: 11s
+     Total waiting time: 20
+     Waiting clients number: 4
+     Total service time: 27
+     Served clients number: 5
+Queue 4: [(49, 29, 3) (12, 30, 3) (8, 37, 1) ] | Total Waiting Time: 7s
+     Total waiting time: 20
+     Waiting clients number: 3
+     Total service time: 29
+     Served clients number: 6
+Queue 5: [(21, 28, 1) (23, 30, 6) (44, 37, 3) ] | Total Waiting Time: 10s
+     Total waiting time: 15
+     Waiting clients number: 3
+     Total service time: 24
+     Served clients number: 6
 
 Time 38
-Waiting clients: (17,39,6) (36,39,3) (37,39,7) 
-Queue 1: [(47, 32, 5) (3, 36, 4) ] | Total Waiting Time: 9s
-     Total waiting time: 55
-     Waiting clients number: 13
-     Total service time: 33
+Waiting clients: (1,39,4) (43,39,3) 
+Queue 1: [(11, 27, 1) (2, 29, 2) (27, 32, 6) ] | Total Waiting Time: 9s
+     Total waiting time: 32
+     Waiting clients number: 6
+     Total service time: 30
      Served clients number: 7
-Queue 2: [(7, 36, 7) (5, 38, 1) ] | Total Waiting Time: 8s
-     Total waiting time: 51
-     Waiting clients number: 15
-     Total service time: 35
-     Served clients number: 8
-Queue 3: [(24, 35, 2) (22, 38, 3) ] | Total Waiting Time: 5s
-     Total waiting time: 48
-     Waiting clients number: 16
-     Total service time: 33
+Queue 2: [(18, 27, 1) (7, 29, 1) (6, 35, 2) ] | Total Waiting Time: 4s
+     Total waiting time: 29
+     Waiting clients number: 7
+     Total service time: 30
      Served clients number: 9
-Queue 4: [(45, 21, 3) (40, 28, 7) ] | Total Waiting Time: 10s
-     Total waiting time: 48
-     Waiting clients number: 13
-     Total service time: 28
+Queue 3: [(19, 26, 1) (16, 29, 6) (28, 35, 3) ] | Total Waiting Time: 10s
+     Total waiting time: 22
+     Waiting clients number: 4
+     Total service time: 27
+     Served clients number: 5
+Queue 4: [(49, 29, 2) (12, 30, 3) (8, 37, 1) ] | Total Waiting Time: 6s
+     Total waiting time: 22
+     Waiting clients number: 4
+     Total service time: 29
      Served clients number: 6
-Queue 5: [(11, 33, 4) (39, 37, 6) ] | Total Waiting Time: 10s
-     Total waiting time: 34
-     Waiting clients number: 15
+Queue 5: [(23, 30, 6) (44, 37, 3) ] | Total Waiting Time: 9s
+     Total waiting time: 17
+     Waiting clients number: 4
      Total service time: 28
      Served clients number: 7
 
 Time 39
 Waiting clients: 
-Queue 1: [(47, 32, 4) (3, 36, 4) (17, 39, 6) ] | Total Waiting Time: 14s
-     Total waiting time: 56
-     Waiting clients number: 13
-     Total service time: 33
-     Served clients number: 7
-Queue 2: [(7, 36, 6) (5, 38, 1) (36, 39, 3) ] | Total Waiting Time: 10s
-     Total waiting time: 52
-     Waiting clients number: 16
-     Total service time: 35
+Queue 1: [(2, 29, 2) (27, 32, 6) (1, 39, 4) ] | Total Waiting Time: 12s
+     Total waiting time: 34
+     Waiting clients number: 6
+     Total service time: 37
      Served clients number: 8
-Queue 3: [(24, 35, 1) (22, 38, 3) (37, 39, 7) ] | Total Waiting Time: 11s
-     Total waiting time: 49
-     Waiting clients number: 17
-     Total service time: 33
-     Served clients number: 9
-Queue 4: [(45, 21, 2) (40, 28, 7) ] | Total Waiting Time: 9s
-     Total waiting time: 49
-     Waiting clients number: 13
-     Total service time: 28
+Queue 2: [(7, 29, 1) (6, 35, 2) (43, 39, 3) ] | Total Waiting Time: 6s
+     Total waiting time: 31
+     Waiting clients number: 7
+     Total service time: 35
+     Served clients number: 10
+Queue 3: [(16, 29, 6) (28, 35, 3) ] | Total Waiting Time: 9s
+     Total waiting time: 24
+     Waiting clients number: 4
+     Total service time: 34
      Served clients number: 6
-Queue 5: [(11, 33, 3) (39, 37, 6) ] | Total Waiting Time: 9s
-     Total waiting time: 35
-     Waiting clients number: 15
+Queue 4: [(49, 29, 1) (12, 30, 3) (8, 37, 1) ] | Total Waiting Time: 5s
+     Total waiting time: 24
+     Waiting clients number: 4
+     Total service time: 29
+     Served clients number: 6
+Queue 5: [(23, 30, 5) (44, 37, 3) ] | Total Waiting Time: 8s
+     Total waiting time: 18
+     Waiting clients number: 4
      Total service time: 28
      Served clients number: 7
 
 Time 40
 Waiting clients: 
-Queue 1: [(47, 32, 3) (3, 36, 4) (17, 39, 6) ] | Total Waiting Time: 13s
-     Total waiting time: 58
-     Waiting clients number: 14
-     Total service time: 33
-     Served clients number: 7
-Queue 2: [(7, 36, 5) (5, 38, 1) (36, 39, 3) ] | Total Waiting Time: 9s
-     Total waiting time: 54
-     Waiting clients number: 17
-     Total service time: 35
-     Served clients number: 8
-Queue 3: [(22, 38, 3) (37, 39, 7) ] | Total Waiting Time: 10s
-     Total waiting time: 51
-     Waiting clients number: 19
-     Total service time: 35
-     Served clients number: 10
-Queue 4: [(45, 21, 1) (40, 28, 7) ] | Total Waiting Time: 8s
-     Total waiting time: 50
-     Waiting clients number: 13
-     Total service time: 28
-     Served clients number: 6
-Queue 5: [(11, 33, 2) (39, 37, 6) ] | Total Waiting Time: 8s
+Queue 1: [(2, 29, 1) (27, 32, 6) (1, 39, 4) ] | Total Waiting Time: 11s
      Total waiting time: 36
-     Waiting clients number: 15
+     Waiting clients number: 7
+     Total service time: 37
+     Served clients number: 8
+Queue 2: [(6, 35, 2) (43, 39, 3) ] | Total Waiting Time: 5s
+     Total waiting time: 33
+     Waiting clients number: 8
+     Total service time: 36
+     Served clients number: 11
+Queue 3: [(16, 29, 5) (28, 35, 3) ] | Total Waiting Time: 8s
+     Total waiting time: 25
+     Waiting clients number: 4
+     Total service time: 34
+     Served clients number: 6
+Queue 4: [(12, 30, 3) (8, 37, 1) ] | Total Waiting Time: 4s
+     Total waiting time: 26
+     Waiting clients number: 4
+     Total service time: 32
+     Served clients number: 7
+Queue 5: [(23, 30, 4) (44, 37, 3) ] | Total Waiting Time: 7s
+     Total waiting time: 19
+     Waiting clients number: 4
      Total service time: 28
      Served clients number: 7
 
 Time 41
 Waiting clients: 
-Queue 1: [(47, 32, 2) (3, 36, 4) (17, 39, 6) ] | Total Waiting Time: 12s
-     Total waiting time: 60
-     Waiting clients number: 14
-     Total service time: 33
-     Served clients number: 7
-Queue 2: [(7, 36, 4) (5, 38, 1) (36, 39, 3) ] | Total Waiting Time: 8s
-     Total waiting time: 56
-     Waiting clients number: 17
-     Total service time: 35
-     Served clients number: 8
-Queue 3: [(22, 38, 2) (37, 39, 7) ] | Total Waiting Time: 9s
-     Total waiting time: 52
-     Waiting clients number: 19
-     Total service time: 35
-     Served clients number: 10
-Queue 4: [(40, 28, 7) ] | Total Waiting Time: 7s
-     Total waiting time: 51
-     Waiting clients number: 14
+Queue 1: [(27, 32, 6) (1, 39, 4) ] | Total Waiting Time: 10s
+     Total waiting time: 38
+     Waiting clients number: 7
+     Total service time: 39
+     Served clients number: 9
+Queue 2: [(6, 35, 1) (43, 39, 3) ] | Total Waiting Time: 4s
+     Total waiting time: 34
+     Waiting clients number: 8
+     Total service time: 36
+     Served clients number: 11
+Queue 3: [(16, 29, 4) (28, 35, 3) ] | Total Waiting Time: 7s
+     Total waiting time: 26
+     Waiting clients number: 4
      Total service time: 34
+     Served clients number: 6
+Queue 4: [(12, 30, 2) (8, 37, 1) ] | Total Waiting Time: 3s
+     Total waiting time: 27
+     Waiting clients number: 4
+     Total service time: 32
      Served clients number: 7
-Queue 5: [(11, 33, 1) (39, 37, 6) ] | Total Waiting Time: 7s
-     Total waiting time: 37
-     Waiting clients number: 15
+Queue 5: [(23, 30, 3) (44, 37, 3) ] | Total Waiting Time: 6s
+     Total waiting time: 20
+     Waiting clients number: 4
      Total service time: 28
      Served clients number: 7
 
 Time 42
 Waiting clients: 
-Queue 1: [(47, 32, 1) (3, 36, 4) (17, 39, 6) ] | Total Waiting Time: 11s
-     Total waiting time: 62
-     Waiting clients number: 14
-     Total service time: 33
-     Served clients number: 7
-Queue 2: [(7, 36, 3) (5, 38, 1) (36, 39, 3) ] | Total Waiting Time: 7s
-     Total waiting time: 58
-     Waiting clients number: 17
-     Total service time: 35
-     Served clients number: 8
-Queue 3: [(22, 38, 1) (37, 39, 7) ] | Total Waiting Time: 8s
-     Total waiting time: 53
-     Waiting clients number: 19
-     Total service time: 35
-     Served clients number: 10
-Queue 4: [(40, 28, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 51
-     Waiting clients number: 14
+Queue 1: [(27, 32, 5) (1, 39, 4) ] | Total Waiting Time: 9s
+     Total waiting time: 39
+     Waiting clients number: 7
+     Total service time: 39
+     Served clients number: 9
+Queue 2: [(43, 39, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 35
+     Waiting clients number: 8
+     Total service time: 38
+     Served clients number: 12
+Queue 3: [(16, 29, 3) (28, 35, 3) ] | Total Waiting Time: 6s
+     Total waiting time: 27
+     Waiting clients number: 4
      Total service time: 34
+     Served clients number: 6
+Queue 4: [(12, 30, 1) (8, 37, 1) ] | Total Waiting Time: 2s
+     Total waiting time: 28
+     Waiting clients number: 4
+     Total service time: 32
      Served clients number: 7
-Queue 5: [(39, 37, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 34
-     Served clients number: 8
+Queue 5: [(23, 30, 2) (44, 37, 3) ] | Total Waiting Time: 5s
+     Total waiting time: 21
+     Waiting clients number: 4
+     Total service time: 28
+     Served clients number: 7
 
 Time 43
 Waiting clients: 
-Queue 1: [(3, 36, 4) (17, 39, 6) ] | Total Waiting Time: 10s
-     Total waiting time: 64
-     Waiting clients number: 15
-     Total service time: 40
-     Served clients number: 8
-Queue 2: [(7, 36, 2) (5, 38, 1) (36, 39, 3) ] | Total Waiting Time: 6s
-     Total waiting time: 60
-     Waiting clients number: 17
+Queue 1: [(27, 32, 4) (1, 39, 4) ] | Total Waiting Time: 8s
+     Total waiting time: 40
+     Waiting clients number: 7
+     Total service time: 39
+     Served clients number: 9
+Queue 2: [(43, 39, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 35
+     Waiting clients number: 8
+     Total service time: 38
+     Served clients number: 12
+Queue 3: [(16, 29, 2) (28, 35, 3) ] | Total Waiting Time: 5s
+     Total waiting time: 28
+     Waiting clients number: 4
+     Total service time: 34
+     Served clients number: 6
+Queue 4: [(8, 37, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 29
+     Waiting clients number: 4
      Total service time: 35
      Served clients number: 8
-Queue 3: [(37, 39, 7) ] | Total Waiting Time: 7s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 38
-     Served clients number: 11
-Queue 4: [(40, 28, 5) ] | Total Waiting Time: 5s
-     Total waiting time: 51
-     Waiting clients number: 14
-     Total service time: 34
+Queue 5: [(23, 30, 1) (44, 37, 3) ] | Total Waiting Time: 4s
+     Total waiting time: 22
+     Waiting clients number: 4
+     Total service time: 28
      Served clients number: 7
-Queue 5: [(39, 37, 5) ] | Total Waiting Time: 5s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 34
-     Served clients number: 8
 
 Time 44
 Waiting clients: 
-Queue 1: [(3, 36, 3) (17, 39, 6) ] | Total Waiting Time: 9s
-     Total waiting time: 65
-     Waiting clients number: 15
-     Total service time: 40
-     Served clients number: 8
-Queue 2: [(7, 36, 1) (5, 38, 1) (36, 39, 3) ] | Total Waiting Time: 5s
-     Total waiting time: 62
-     Waiting clients number: 17
-     Total service time: 35
-     Served clients number: 8
-Queue 3: [(37, 39, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 54
-     Waiting clients number: 20
+Queue 1: [(27, 32, 3) (1, 39, 4) ] | Total Waiting Time: 7s
+     Total waiting time: 41
+     Waiting clients number: 7
+     Total service time: 39
+     Served clients number: 9
+Queue 2: [(43, 39, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 35
+     Waiting clients number: 8
      Total service time: 38
-     Served clients number: 11
-Queue 4: [(40, 28, 4) ] | Total Waiting Time: 4s
-     Total waiting time: 51
-     Waiting clients number: 14
+     Served clients number: 12
+Queue 3: [(16, 29, 1) (28, 35, 3) ] | Total Waiting Time: 4s
+     Total waiting time: 29
+     Waiting clients number: 4
      Total service time: 34
-     Served clients number: 7
-Queue 5: [(39, 37, 4) ] | Total Waiting Time: 4s
-     Total waiting time: 38
-     Waiting clients number: 16
+     Served clients number: 6
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
+Queue 5: [(44, 37, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 23
+     Waiting clients number: 4
      Total service time: 34
      Served clients number: 8
 
 Time 45
 Waiting clients: 
-Queue 1: [(3, 36, 2) (17, 39, 6) ] | Total Waiting Time: 8s
-     Total waiting time: 66
-     Waiting clients number: 15
-     Total service time: 40
-     Served clients number: 8
-Queue 2: [(5, 38, 1) (36, 39, 3) ] | Total Waiting Time: 4s
-     Total waiting time: 64
-     Waiting clients number: 18
-     Total service time: 42
+Queue 1: [(27, 32, 2) (1, 39, 4) ] | Total Waiting Time: 6s
+     Total waiting time: 42
+     Waiting clients number: 7
+     Total service time: 39
      Served clients number: 9
-Queue 3: [(37, 39, 5) ] | Total Waiting Time: 5s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 38
-     Served clients number: 11
-Queue 4: [(40, 28, 3) ] | Total Waiting Time: 3s
-     Total waiting time: 51
-     Waiting clients number: 14
-     Total service time: 34
+Queue 2: [] | Total Waiting Time: 0s
+     Total waiting time: 35
+     Waiting clients number: 8
+     Total service time: 41
+     Served clients number: 13
+Queue 3: [(28, 35, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 30
+     Waiting clients number: 4
+     Total service time: 40
      Served clients number: 7
-Queue 5: [(39, 37, 3) ] | Total Waiting Time: 3s
-     Total waiting time: 38
-     Waiting clients number: 16
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
+Queue 5: [(44, 37, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 23
+     Waiting clients number: 4
      Total service time: 34
      Served clients number: 8
 
 Time 46
 Waiting clients: 
-Queue 1: [(3, 36, 1) (17, 39, 6) ] | Total Waiting Time: 7s
-     Total waiting time: 67
-     Waiting clients number: 15
+Queue 1: [(27, 32, 1) (1, 39, 4) ] | Total Waiting Time: 5s
+     Total waiting time: 43
+     Waiting clients number: 7
+     Total service time: 39
+     Served clients number: 9
+Queue 2: [] | Total Waiting Time: 0s
+     Total waiting time: 35
+     Waiting clients number: 8
+     Total service time: 41
+     Served clients number: 13
+Queue 3: [(28, 35, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 30
+     Waiting clients number: 4
      Total service time: 40
-     Served clients number: 8
-Queue 2: [(36, 39, 3) ] | Total Waiting Time: 3s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 43
-     Served clients number: 10
-Queue 3: [(37, 39, 4) ] | Total Waiting Time: 4s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 38
-     Served clients number: 11
-Queue 4: [(40, 28, 2) ] | Total Waiting Time: 2s
-     Total waiting time: 51
-     Waiting clients number: 14
-     Total service time: 34
      Served clients number: 7
-Queue 5: [(39, 37, 2) ] | Total Waiting Time: 2s
-     Total waiting time: 38
-     Waiting clients number: 16
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
+Queue 5: [(44, 37, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 23
+     Waiting clients number: 4
      Total service time: 34
      Served clients number: 8
 
 Time 47
 Waiting clients: 
-Queue 1: [(17, 39, 6) ] | Total Waiting Time: 6s
-     Total waiting time: 68
-     Waiting clients number: 16
-     Total service time: 44
-     Served clients number: 9
-Queue 2: [(36, 39, 2) ] | Total Waiting Time: 2s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 43
+Queue 1: [(1, 39, 4) ] | Total Waiting Time: 4s
+     Total waiting time: 44
+     Waiting clients number: 7
+     Total service time: 45
      Served clients number: 10
-Queue 3: [(37, 39, 3) ] | Total Waiting Time: 3s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 38
-     Served clients number: 11
-Queue 4: [(40, 28, 1) ] | Total Waiting Time: 1s
-     Total waiting time: 51
-     Waiting clients number: 14
-     Total service time: 34
+Queue 2: [] | Total Waiting Time: 0s
+     Total waiting time: 35
+     Waiting clients number: 8
+     Total service time: 41
+     Served clients number: 13
+Queue 3: [(28, 35, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 30
+     Waiting clients number: 4
+     Total service time: 40
      Served clients number: 7
-Queue 5: [(39, 37, 1) ] | Total Waiting Time: 1s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 34
-     Served clients number: 8
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
+Queue 5: [] | Total Waiting Time: 0s
+     Total waiting time: 23
+     Waiting clients number: 4
+     Total service time: 37
+     Served clients number: 9
 
 Time 48
 Waiting clients: 
-Queue 1: [(17, 39, 5) ] | Total Waiting Time: 5s
-     Total waiting time: 68
-     Waiting clients number: 16
-     Total service time: 44
-     Served clients number: 9
-Queue 2: [(36, 39, 1) ] | Total Waiting Time: 1s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 43
+Queue 1: [(1, 39, 3) ] | Total Waiting Time: 3s
+     Total waiting time: 44
+     Waiting clients number: 7
+     Total service time: 45
      Served clients number: 10
-Queue 3: [(37, 39, 2) ] | Total Waiting Time: 2s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 38
-     Served clients number: 11
-Queue 4: [] | Total Waiting Time: 0s
-     Total waiting time: 51
-     Waiting clients number: 14
+Queue 2: [] | Total Waiting Time: 0s
+     Total waiting time: 35
+     Waiting clients number: 8
      Total service time: 41
+     Served clients number: 13
+Queue 3: [] | Total Waiting Time: 0s
+     Total waiting time: 30
+     Waiting clients number: 4
+     Total service time: 43
      Served clients number: 8
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
 Queue 5: [] | Total Waiting Time: 0s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 40
+     Total waiting time: 23
+     Waiting clients number: 4
+     Total service time: 37
      Served clients number: 9
 
 Time 49
 Waiting clients: 
-Queue 1: [(17, 39, 4) ] | Total Waiting Time: 4s
-     Total waiting time: 68
-     Waiting clients number: 16
-     Total service time: 44
-     Served clients number: 9
+Queue 1: [(1, 39, 2) ] | Total Waiting Time: 2s
+     Total waiting time: 44
+     Waiting clients number: 7
+     Total service time: 45
+     Served clients number: 10
 Queue 2: [] | Total Waiting Time: 0s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 46
-     Served clients number: 11
-Queue 3: [(37, 39, 1) ] | Total Waiting Time: 1s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 38
-     Served clients number: 11
-Queue 4: [] | Total Waiting Time: 0s
-     Total waiting time: 51
-     Waiting clients number: 14
+     Total waiting time: 35
+     Waiting clients number: 8
      Total service time: 41
+     Served clients number: 13
+Queue 3: [] | Total Waiting Time: 0s
+     Total waiting time: 30
+     Waiting clients number: 4
+     Total service time: 43
      Served clients number: 8
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
 Queue 5: [] | Total Waiting Time: 0s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 40
+     Total waiting time: 23
+     Waiting clients number: 4
+     Total service time: 37
      Served clients number: 9
 
 Time 50
 Waiting clients: 
-Queue 1: [(17, 39, 3) ] | Total Waiting Time: 3s
-     Total waiting time: 68
-     Waiting clients number: 16
-     Total service time: 44
-     Served clients number: 9
-Queue 2: [] | Total Waiting Time: 0s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 46
-     Served clients number: 11
-Queue 3: [] | Total Waiting Time: 0s
-     Total waiting time: 54
-     Waiting clients number: 20
+Queue 1: [(1, 39, 1) ] | Total Waiting Time: 1s
+     Total waiting time: 44
+     Waiting clients number: 7
      Total service time: 45
-     Served clients number: 12
-Queue 4: [] | Total Waiting Time: 0s
-     Total waiting time: 51
-     Waiting clients number: 14
-     Total service time: 41
-     Served clients number: 8
-Queue 5: [] | Total Waiting Time: 0s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 40
-     Served clients number: 9
-
-Time 51
-Waiting clients: 
-Queue 1: [(17, 39, 2) ] | Total Waiting Time: 2s
-     Total waiting time: 68
-     Waiting clients number: 16
-     Total service time: 44
-     Served clients number: 9
+     Served clients number: 10
 Queue 2: [] | Total Waiting Time: 0s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 46
-     Served clients number: 11
-Queue 3: [] | Total Waiting Time: 0s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 45
-     Served clients number: 12
-Queue 4: [] | Total Waiting Time: 0s
-     Total waiting time: 51
-     Waiting clients number: 14
+     Total waiting time: 35
+     Waiting clients number: 8
      Total service time: 41
-     Served clients number: 8
-Queue 5: [] | Total Waiting Time: 0s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 40
-     Served clients number: 9
-
-Time 52
-Waiting clients: 
-Queue 1: [(17, 39, 1) ] | Total Waiting Time: 1s
-     Total waiting time: 68
-     Waiting clients number: 16
-     Total service time: 44
-     Served clients number: 9
-Queue 2: [] | Total Waiting Time: 0s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 46
-     Served clients number: 11
+     Served clients number: 13
 Queue 3: [] | Total Waiting Time: 0s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 45
-     Served clients number: 12
-Queue 4: [] | Total Waiting Time: 0s
-     Total waiting time: 51
-     Waiting clients number: 14
-     Total service time: 41
+     Total waiting time: 30
+     Waiting clients number: 4
+     Total service time: 43
      Served clients number: 8
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
 Queue 5: [] | Total Waiting Time: 0s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 40
+     Total waiting time: 23
+     Waiting clients number: 4
+     Total service time: 37
      Served clients number: 9
 
 FINAL SIMULATION STATUS
-Time 53
+Time 51
 Waiting clients: 
 Queue 1: [] | Total Waiting Time: 0s
-     Total waiting time: 68
-     Waiting clients number: 16
-     Total service time: 50
-     Served clients number: 10
-Queue 2: [] | Total Waiting Time: 0s
-     Total waiting time: 65
-     Waiting clients number: 19
-     Total service time: 46
+     Total waiting time: 44
+     Waiting clients number: 7
+     Total service time: 49
      Served clients number: 11
-Queue 3: [] | Total Waiting Time: 0s
-     Total waiting time: 54
-     Waiting clients number: 20
-     Total service time: 45
-     Served clients number: 12
-Queue 4: [] | Total Waiting Time: 0s
-     Total waiting time: 51
-     Waiting clients number: 14
+Queue 2: [] | Total Waiting Time: 0s
+     Total waiting time: 35
+     Waiting clients number: 8
      Total service time: 41
+     Served clients number: 13
+Queue 3: [] | Total Waiting Time: 0s
+     Total waiting time: 30
+     Waiting clients number: 4
+     Total service time: 43
      Served clients number: 8
+Queue 4: [] | Total Waiting Time: 0s
+     Total waiting time: 29
+     Waiting clients number: 4
+     Total service time: 36
+     Served clients number: 9
 Queue 5: [] | Total Waiting Time: 0s
-     Total waiting time: 38
-     Waiting clients number: 16
-     Total service time: 40
+     Total waiting time: 23
+     Waiting clients number: 4
+     Total service time: 37
      Served clients number: 9
 
-Average waiting time: 3.2470589
-Average service time: 4.44
-Peak hour: 25 | Clients number: 18
+Average waiting time: 5.962963
+Average service time: 4.12
+Peak hour: 30 | Clients number: 15
